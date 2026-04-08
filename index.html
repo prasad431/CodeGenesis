@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeGenesis Platform Configuration</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body data-page="configuration">
+    <div class="enterprise-shell">
+      <header class="topbar">
+        <div class="brand-cluster">
+          <div class="brand-mark">CG</div>
+          <div class="brand-copy">
+            <p class="eyebrow">CodeGenesis</p>
+            <h1>Platform Configuration</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a
+            class="page-link page-link--ghost"
+            href="./intelligence.html"
+            data-configuration-next-link
+            data-advanced-label="Open Intelligence Stack"
+            data-standard-label="Open Source Learning"
+          >
+            Open Intelligence Stack
+          </a>
+          <button
+            type="button"
+            class="page-link page-link--primary"
+            data-action="open-next-stage"
+            data-configuration-next-action
+            data-advanced-label="Continue to Advanced Intelligence"
+            data-standard-label="Continue to Source Learning"
+          >
+            Continue to Intelligence
+          </button>
+        </div>
+      </header>
+
+      <section class="workflow-strip" aria-label="Workflow progress">
+        <a class="workflow-step workflow-step--current" href="./index.html" data-step-key="configuration" aria-current="step">
+          <span class="workflow-step__number" data-step-number>01</span>
+          <div class="workflow-step__body">
+            <strong>Configuration</strong>
+            <small>Current step: define environment, blueprint, and delivery posture.</small>
+          </div>
+          <span class="workflow-step__state">Current</span>
+        </a>
+        <a class="workflow-step workflow-step--next" href="./intelligence.html" data-step-key="intelligence">
+          <span class="workflow-step__number" data-step-number>02</span>
+          <div class="workflow-step__body">
+            <strong>Intelligence Stack</strong>
+            <small>Next: choose AI reasoning, embeddings, and vector retrieval.</small>
+          </div>
+          <span class="workflow-step__state">Next</span>
+        </a>
+        <a class="workflow-step workflow-step--upcoming" href="./learning.html" data-step-key="learning">
+          <span class="workflow-step__number" data-step-number>03</span>
+          <div class="workflow-step__body">
+            <strong>Source Learning</strong>
+            <small>Then teach the platform with source code and target preferences.</small>
+          </div>
+          <span class="workflow-step__state">Upcoming</span>
+        </a>
+        <a class="workflow-step workflow-step--upcoming" href="./results.html" data-step-key="results">
+          <span class="workflow-step__number" data-step-number>04</span>
+          <div class="workflow-step__body">
+            <strong>Results Review</strong>
+            <small>Finally review pseudo-code, dependencies, and generated output.</small>
+          </div>
+          <span class="workflow-step__state">Upcoming</span>
+        </a>
+      </section>
+
+      <div class="shell-grid">
+        <aside class="workspace-rail">
+          <section class="rail-panel rail-panel--intro">
+            <p class="section-kicker">Configuration</p>
+            <h2>Capture the operating environment, engineering workspace, blueprint, and delivery posture before moving into the intelligence setup.</h2>
+            <p>
+              Use this page only for platform governance: operating system,
+              engineering tools, project architecture, default language, and
+              deployment posture.
+            </p>
+          </section>
+
+          <nav class="rail-nav" aria-label="Flow">
+            <a class="rail-nav__item rail-nav__item--current" href="./index.html" data-step-key="configuration" aria-current="page">
+              <span data-step-number>01</span>
+              <strong>Configuration</strong>
+              <small>Environment, IDE, blueprint, deployment</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--next" href="./intelligence.html" data-step-key="intelligence">
+              <span data-step-number>02</span>
+              <strong>Intelligence Stack</strong>
+              <small>AI provider, models, vector retrieval</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--upcoming" href="./learning.html" data-step-key="learning">
+              <span data-step-number>03</span>
+              <strong>Source Learning</strong>
+              <small>Language intake, source code, target setup</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--upcoming" href="./results.html" data-step-key="results">
+              <span data-step-number>04</span>
+              <strong>Results Review</strong>
+              <small>Pseudo-code, dependency analysis, generated output</small>
+            </a>
+          </nav>
+
+          <section class="rail-panel">
+            <p class="section-kicker">Configuration Status</p>
+            <div class="inline-callout" id="configurationPageStatus"></div>
+          </section>
+        </aside>
+
+        <main class="workspace-main">
+          <section class="command-deck command-deck--workspace">
+            <div class="command-deck__copy">
+              <p class="eyebrow">Configuration Stage</p>
+              <h2>Finalize the platform context here before moving into the dedicated intelligence setup.</h2>
+              <p>
+                This page is focused on the execution environment, blueprint,
+                and deployment intent. The AI and vector retrieval stack now
+                lives on its own page before source learning begins.
+              </p>
+            </div>
+
+            <div class="command-deck__actions">
+              <button
+                type="button"
+                class="primary-button"
+                data-action="open-next-stage"
+                data-configuration-next-action
+                data-advanced-label="Next: Advanced Intelligence"
+                data-standard-label="Next: Source Learning"
+              >
+                Next: Intelligence Stack
+              </button>
+              <a
+                class="page-link page-link--ghost page-link--inline"
+                href="./intelligence.html"
+                data-configuration-next-link
+                data-advanced-label="Go to Advanced Step"
+                data-standard-label="Go to Source Learning"
+              >
+                Go to Step 2
+              </a>
+            </div>
+          </section>
+
+          <section class="module-card module-card--configuration" aria-labelledby="configuration-title">
+            <div class="module-card__header">
+              <div>
+                <p class="module-kicker">Platform Foundation</p>
+                <h2 id="configuration-title">Configuration Workbench</h2>
+                <p class="module-description">
+                  Define the operating environment, engineering workspace,
+                  default language, and deployment posture for the platform.
+                </p>
+              </div>
+              <div class="module-badge">Platform Governance</div>
+            </div>
+
+            <div class="module-card__body module-card__body--configuration module-card__body--governance">
+              <div class="selection-main" id="configurationForm">
+                <section class="control-section control-section--mode">
+                  <div class="control-section__header">
+                    <div>
+                      <p class="section-kicker">Workflow</p>
+                      <h3>Experience mode</h3>
+                    </div>
+                    <p>
+                      Standard mode keeps the path focused and uses the managed
+                      intelligence defaults. Advanced mode reveals the separate
+                      intelligence stage and its expert controls.
+                    </p>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="choice-grid choice-grid--dual" id="workflowModeCards"></div>
+                  </div>
+
+                  <div class="field field--callout">
+                    <span>Mode guidance</span>
+                    <div class="inline-callout" id="workflowModeRecommendation"></div>
+                  </div>
+                </section>
+
+                <section class="control-section control-section--platform">
+                  <div class="control-section__header">
+                    <div>
+                      <p class="section-kicker">Platform</p>
+                      <h3>Execution environment</h3>
+                    </div>
+                    <p>
+                      Choose the host operating context and engineering
+                      workspace that should constrain the generated platform.
+                    </p>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Operating system</p>
+                        <p class="field-hint">Defines the host assumptions for toolchain compatibility.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--triple" id="operatingSystemCards"></div>
+                  </div>
+
+                  <div class="field-row">
+                    <label class="field field--panel">
+                      <span>OS version</span>
+                      <select id="operatingSystemVersionSelect"></select>
+                      <small class="field-hint">Pin the supported release target.</small>
+                    </label>
+                    <label class="field field--panel">
+                      <span>Virtual device</span>
+                      <select id="virtualDeviceSelect"></select>
+                      <small class="field-hint">Set the primary simulator or device mode for validation.</small>
+                    </label>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">IDE</p>
+                        <p class="field-hint">Select the standard engineering workspace for the team.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--quad" id="ideCards"></div>
+                  </div>
+
+                  <div class="field-row">
+                    <label class="field field--panel">
+                      <span>IDE version</span>
+                      <select id="ideVersionSelect"></select>
+                      <small class="field-hint">Lock the developer experience to a known editor release.</small>
+                    </label>
+                    <div class="field field--callout">
+                      <span>Workspace guidance</span>
+                      <div class="inline-callout" id="workspaceRecommendation"></div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="control-section control-section--blueprint">
+                  <div class="control-section__header">
+                    <div>
+                      <p class="section-kicker">Blueprint</p>
+                      <h3>Project and language design</h3>
+                    </div>
+                    <p>
+                      Shape what gets built, how it is structured, and what
+                      runtime becomes the default implementation target.
+                    </p>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Project type</p>
+                        <p class="field-hint">Sets the dominant platform intent and expected operating model.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--dual" id="projectTypeCards"></div>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Architecture</p>
+                        <p class="field-hint">Choose the structural pattern the generated platform should reflect.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--dual" id="architectureCards"></div>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Primary language</p>
+                        <p class="field-hint">This selection becomes the default output preference across the platform.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--catalog" id="primaryLanguageCards"></div>
+                  </div>
+
+                  <div class="field-row">
+                    <label class="field field--panel">
+                      <span>Language version</span>
+                      <select id="primaryLanguageVersionSelect"></select>
+                      <small class="field-hint">Pin the default generation target to a specific language release.</small>
+                    </label>
+                    <div class="field field--callout">
+                      <span>Language guidance</span>
+                      <div class="inline-callout" id="languageRecommendation"></div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="control-section control-section--delivery">
+                  <div class="control-section__header">
+                    <div>
+                      <p class="section-kicker">Delivery</p>
+                      <h3>Deployment posture</h3>
+                    </div>
+                    <p>
+                      Decide where the platform is expected to run first so the
+                      rest of the workflow inherits realistic execution targets.
+                    </p>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Deployment target</p>
+                        <p class="field-hint">Establish the default launch context for generated output.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--dual" id="deploymentTargetCards"></div>
+                  </div>
+                </section>
+              </div>
+
+              <aside class="review-column review-column--governance">
+                <section class="review-panel">
+                  <div class="review-panel__header">
+                    <p class="module-kicker">Selection Review</p>
+                    <h3>Current platform profile</h3>
+                  </div>
+
+                  <div class="summary-stat-grid">
+                    <article class="summary-stat">
+                      <strong id="selectionReadinessValue">0/0</strong>
+                      <span>Linked decisions</span>
+                    </article>
+                    <article class="summary-stat">
+                      <strong id="selectionProfileValue">Profile pending</strong>
+                      <span>Active profile</span>
+                    </article>
+                  </div>
+
+                  <div class="chip-grid" id="environmentBadges"></div>
+                  <div class="stack-list" id="configurationChecklist"></div>
+                  <div class="summary-copy" id="configurationSummary"></div>
+                </section>
+              </aside>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

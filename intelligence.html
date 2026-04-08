@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeGenesis Intelligence Stack</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body data-page="intelligence">
+    <div class="enterprise-shell enterprise-shell--intelligence">
+      <header class="topbar topbar--intelligence">
+        <div class="brand-cluster">
+          <div class="brand-mark">CG</div>
+          <div class="brand-copy">
+            <p class="eyebrow">CodeGenesis</p>
+            <h1>Intelligence Stack</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="page-link page-link--ghost" href="./index.html">Back to Configuration</a>
+          <button type="button" class="page-link page-link--primary" data-action="open-learning">
+            Continue to Source Learning
+          </button>
+        </div>
+      </header>
+
+      <section class="workflow-strip workflow-strip--intelligence" aria-label="Workflow progress">
+        <a class="workflow-step workflow-step--completed" href="./index.html" data-step-key="configuration">
+          <span class="workflow-step__number" data-step-number>01</span>
+          <div class="workflow-step__body">
+            <strong>Configuration</strong>
+            <small>Completed foundation step with environment and delivery selections.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--current" href="./intelligence.html" data-step-key="intelligence" aria-current="step">
+          <span class="workflow-step__number" data-step-number>02</span>
+          <div class="workflow-step__body">
+            <strong>Intelligence Stack</strong>
+            <small>Current step: confirm AI reasoning, embeddings, and retrieval strategy.</small>
+          </div>
+          <span class="workflow-step__state">Current</span>
+        </a>
+        <a class="workflow-step workflow-step--next" href="./learning.html" data-step-key="learning">
+          <span class="workflow-step__number" data-step-number>03</span>
+          <div class="workflow-step__body">
+            <strong>Source Learning</strong>
+            <small>Next: teach the learner with source code and choose the output target.</small>
+          </div>
+          <span class="workflow-step__state">Next</span>
+        </a>
+        <a class="workflow-step workflow-step--upcoming" href="./results.html" data-step-key="results">
+          <span class="workflow-step__number" data-step-number>04</span>
+          <div class="workflow-step__body">
+            <strong>Results Review</strong>
+            <small>Then review pseudo-code, dependencies, and generated source output.</small>
+          </div>
+          <span class="workflow-step__state">Upcoming</span>
+        </a>
+      </section>
+
+      <div class="shell-grid">
+        <aside class="workspace-rail">
+          <section class="rail-panel rail-panel--intro">
+            <p class="section-kicker">Intelligence</p>
+            <h2>Choose how the platform understands code syntax, logic, and retrieval context before source learning begins.</h2>
+            <p>
+              This page is dedicated to governed reasoning models, embeddings,
+              vector memory, and retrieval strategy. Confirm these decisions
+              here before opening the source learning workspace.
+            </p>
+          </section>
+
+          <nav class="rail-nav" aria-label="Flow">
+            <a class="rail-nav__item rail-nav__item--completed" href="./index.html" data-step-key="configuration">
+              <span data-step-number>01</span>
+              <strong>Configuration</strong>
+              <small>Environment, IDE, blueprint, deployment</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--current" href="./intelligence.html" data-step-key="intelligence" aria-current="page">
+              <span data-step-number>02</span>
+              <strong>Intelligence Stack</strong>
+              <small>AI provider, models, vector retrieval</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--next" href="./learning.html" data-step-key="learning">
+              <span data-step-number>03</span>
+              <strong>Source Learning</strong>
+              <small>Language intake, source code, target setup</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--upcoming" href="./results.html" data-step-key="results">
+              <span data-step-number>04</span>
+              <strong>Results Review</strong>
+              <small>Pseudo-code, dependency analysis, generated output</small>
+            </a>
+          </nav>
+
+          <section class="rail-panel">
+            <p class="section-kicker">Intelligence Status</p>
+            <div class="inline-callout" id="intelligencePageStatus"></div>
+          </section>
+        </aside>
+
+        <main class="workspace-main">
+          <section class="command-deck command-deck--workspace command-deck--intelligence">
+            <div class="command-deck__copy">
+              <p class="eyebrow">Intelligence Stage</p>
+              <h2>Lock the AI reasoning and vector retrieval stack before the platform starts learning from source code.</h2>
+              <p>
+                Source learning is intentionally placed after this step so the
+                learner always runs against an explicit reasoning, embedding,
+                and semantic-retrieval profile.
+              </p>
+            </div>
+
+            <div class="command-deck__actions">
+              <button type="button" class="primary-button" data-action="open-learning">
+                Next: Source Learning
+              </button>
+              <a class="page-link page-link--ghost page-link--inline" href="./index.html">
+                Back to Step 1
+              </a>
+            </div>
+          </section>
+
+          <section class="module-card module-card--configuration module-card--intelligence" aria-labelledby="intelligence-title">
+            <div class="module-card__header">
+              <div>
+                <p class="module-kicker">Intelligence Layer</p>
+                <h2 id="intelligence-title">AI and Vector Retrieval Stack</h2>
+                <p class="module-description">
+                  Define the governed reasoning path that will analyze code
+                  syntax, logic, cross-file dependencies, and semantic recall.
+                </p>
+              </div>
+              <div class="module-badge">Semantic Governance</div>
+            </div>
+
+            <div class="module-card__body module-card__body--configuration module-card__body--governance">
+              <div class="selection-main">
+                <section class="control-section control-section--intelligence">
+                  <div class="control-section__header">
+                    <div>
+                      <p class="section-kicker">Intelligence</p>
+                      <h3>AI and vector retrieval stack</h3>
+                    </div>
+                    <p>
+                      Define how the platform should understand provided code
+                      syntax and logic using governed reasoning models,
+                      embeddings, and semantic memory.
+                    </p>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">AI provider</p>
+                        <p class="field-hint">Choose the reasoning stack that will analyze patterns, semantics, and code intent.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--catalog" id="aiProviderCards"></div>
+                  </div>
+
+                  <div class="field-row">
+                    <label class="field field--panel">
+                      <span>Analysis model</span>
+                      <select id="analysisModelSelect"></select>
+                      <small class="field-hint">Primary reasoning model for syntax and logic understanding.</small>
+                    </label>
+                    <label class="field field--panel">
+                      <span>Embedding model</span>
+                      <select id="embeddingModelSelect"></select>
+                      <small class="field-hint">Model used to index code meaning for retrieval and similarity search.</small>
+                    </label>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Vector database</p>
+                        <p class="field-hint">Select where code chunks, syntax motifs, and logic summaries are stored for recall.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--catalog" id="vectorDatabaseCards"></div>
+                  </div>
+
+                  <div class="control-cluster">
+                    <div class="control-cluster__label-row">
+                      <div>
+                        <p class="control-title">Retrieval strategy</p>
+                        <p class="field-hint">Control how the platform combines deterministic parsing with semantic search.</p>
+                      </div>
+                    </div>
+                    <div class="choice-grid choice-grid--triple" id="retrievalStrategyCards"></div>
+                  </div>
+
+                  <div class="field field--callout">
+                    <span>Intelligence guidance</span>
+                    <div class="inline-callout" id="intelligenceRecommendation"></div>
+                  </div>
+
+                  <div class="field field--callout">
+                    <span>Continuation status</span>
+                    <div class="inline-callout" id="intelligenceConfirmation"></div>
+                  </div>
+                </section>
+              </div>
+
+              <aside class="review-column review-column--governance">
+                <section class="review-panel">
+                  <div class="review-panel__header">
+                    <p class="module-kicker">Intelligence Review</p>
+                    <h3>Current reasoning profile</h3>
+                  </div>
+
+                  <div class="summary-stat-grid">
+                    <article class="summary-stat">
+                      <strong id="selectionReadinessValue">0/0</strong>
+                      <span>Linked decisions</span>
+                    </article>
+                    <article class="summary-stat">
+                      <strong id="selectionProfileValue">Profile pending</strong>
+                      <span>Active profile</span>
+                    </article>
+                  </div>
+
+                  <div class="chip-grid" id="environmentBadges"></div>
+                  <div class="stack-list" id="configurationChecklist"></div>
+                  <div class="summary-copy" id="configurationSummary"></div>
+                </section>
+              </aside>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

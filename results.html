@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeGenesis Results</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body data-page="results">
+    <div class="enterprise-shell enterprise-shell--results">
+      <header class="topbar topbar--results">
+        <div class="brand-cluster">
+          <div class="brand-mark">CG</div>
+          <div class="brand-copy">
+            <p class="eyebrow">CodeGenesis</p>
+            <h1>Results Review</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="page-link page-link--ghost" href="./learning.html">Back to Source Learning</a>
+          <button type="button" class="page-link page-link--primary" id="refreshResultsButton">
+            Refresh Results
+          </button>
+        </div>
+      </header>
+
+      <section class="workflow-strip workflow-strip--results" aria-label="Workflow progress">
+        <a class="workflow-step workflow-step--completed" href="./index.html" data-step-key="configuration">
+          <span class="workflow-step__number" data-step-number>01</span>
+          <div class="workflow-step__body">
+            <strong>Configuration</strong>
+            <small>Completed with platform, blueprint, and delivery context.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--completed" href="./intelligence.html" data-step-key="intelligence">
+          <span class="workflow-step__number" data-step-number>02</span>
+          <div class="workflow-step__body">
+            <strong>Intelligence Stack</strong>
+            <small>Completed with AI reasoning and vector retrieval selections.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--completed" href="./learning.html" data-step-key="learning">
+          <span class="workflow-step__number" data-step-number>03</span>
+          <div class="workflow-step__body">
+            <strong>Source Learning</strong>
+            <small>Completed with source analysis and target runtime preparation.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--current" href="./results.html" data-step-key="results" aria-current="step">
+          <span class="workflow-step__number" data-step-number>04</span>
+          <div class="workflow-step__body">
+            <strong>Results Review</strong>
+            <small>Current step: validate pseudo-code, dependencies, and generated code.</small>
+          </div>
+          <span class="workflow-step__state">Current</span>
+        </a>
+      </section>
+
+      <div class="shell-grid">
+        <aside class="workspace-rail">
+          <section class="rail-panel rail-panel--intro">
+            <p class="section-kicker">Results Flow</p>
+            <h2>Review the normalized pseudo-code, dependency reasoning, and generated output without the selection controls in the way.</h2>
+            <p>
+              This page is dedicated to interpretation and output review. Use the
+              configuration page or the source learning page whenever you want to
+              change the environment, source code, or output target.
+            </p>
+          </section>
+
+          <nav class="rail-nav" aria-label="Flow">
+            <a class="rail-nav__item rail-nav__item--completed" href="./index.html" data-step-key="configuration">
+              <span data-step-number>01</span>
+              <strong>Configuration</strong>
+              <small>Environment, IDE, blueprint, deployment</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--completed" href="./intelligence.html" data-step-key="intelligence">
+              <span data-step-number>02</span>
+              <strong>Intelligence Stack</strong>
+              <small>AI provider, models, vector retrieval</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--completed" href="./learning.html" data-step-key="learning">
+              <span data-step-number>03</span>
+              <strong>Source Learning</strong>
+              <small>Language intake, source code, target setup</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--current" href="./results.html" data-step-key="results" aria-current="page">
+              <span data-step-number>04</span>
+              <strong>Results Review</strong>
+              <small>Pseudo-code, dependency analysis, generated output</small>
+            </a>
+          </nav>
+
+          <section class="rail-panel">
+            <p class="section-kicker">Current Profile</p>
+            <div class="chip-grid" id="resultsProfileBadges"></div>
+          </section>
+
+          <section class="rail-panel">
+            <p class="section-kicker">Result Status</p>
+            <div class="inline-callout" id="resultsPageStatus"></div>
+          </section>
+        </aside>
+
+        <main class="workspace-main">
+          <section class="command-deck command-deck--results">
+            <div class="command-deck__copy">
+              <p class="eyebrow">Results Console</p>
+              <h2>All generated logic is grouped here for review, validation, and iteration.</h2>
+              <p>
+                The learner output, dependency mapping, and generated code bundle
+                are intentionally separated from the setup workflow to improve
+                readability and review quality.
+              </p>
+            </div>
+
+            <div class="command-deck__metrics">
+              <article class="metric-band">
+                <span class="metric-band__value" id="resultsFileCount">0</span>
+                <span class="metric-band__label">Workspace files</span>
+              </article>
+              <article class="metric-band">
+                <span class="metric-band__value" id="resultsPatternCount">0</span>
+                <span class="metric-band__label">Detected patterns</span>
+              </article>
+              <article class="metric-band">
+                <span class="metric-band__value" id="resultsWarningCount">0</span>
+                <span class="metric-band__label">Generator warnings</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="results-summary-grid">
+            <article class="review-panel review-panel--results">
+              <div class="review-panel__header">
+                <div>
+                  <p class="module-kicker">Summary</p>
+                  <h3>Execution context</h3>
+                </div>
+              </div>
+              <div class="summary-copy" id="resultsNarrative"></div>
+            </article>
+
+            <article class="control-section control-section--results">
+              <div class="control-section__header">
+                <div>
+                  <p class="section-kicker">Source</p>
+                  <h3>Learning profile</h3>
+                </div>
+              </div>
+              <div class="inline-callout inline-callout--strong" id="resultsSourceSummary"></div>
+              <div class="inline-callout inline-callout--intelligence" id="resultsIntelligenceSummary"></div>
+              <div class="inline-callout inline-callout--strong" id="resultsTargetSummary"></div>
+            </article>
+          </section>
+
+          <section class="results-board">
+            <div class="results-column">
+              <section class="preview-panel preview-panel--pseudo">
+                <div class="preview-panel__header">
+                  <div>
+                    <p class="section-kicker">Normalized Output</p>
+                    <h3>Generated pseudo-code</h3>
+                  </div>
+                  <span class="preview-panel__badge">Review surface</span>
+                </div>
+
+                <label class="field">
+                  <span>Pseudo-code workspace</span>
+                  <textarea
+                    id="pseudoCodeOutput"
+                    rows="20"
+                    spellcheck="false"
+                    placeholder="Generated pseudo-code will appear here."
+                  ></textarea>
+                </label>
+              </section>
+
+              <div class="insight-grid" id="syntaxInsights"></div>
+
+              <div class="analysis-grid">
+                <section class="analysis-panel">
+                  <div class="analysis-panel__header">
+                    <strong>Workspace inventory</strong>
+                    <span>Files and exported logic</span>
+                  </div>
+                  <div class="stack-list" id="workspaceInventory"></div>
+                </section>
+
+                <section class="analysis-panel">
+                  <div class="analysis-panel__header">
+                    <strong>Dependency relations</strong>
+                    <span>Imports, calls, and inferred file relationships</span>
+                  </div>
+                  <div class="stack-list" id="dependencyRelations"></div>
+                </section>
+              </div>
+
+              <section class="control-section control-section--results">
+                <div class="control-section__header">
+                  <div>
+                    <p class="section-kicker">Patterns</p>
+                    <h3>Detected coding motifs</h3>
+                  </div>
+                </div>
+                <div class="chip-grid" id="patternCatalog"></div>
+              </section>
+
+              <section class="control-section control-section--results">
+                <div class="control-section__header">
+                  <div>
+                    <p class="section-kicker">Notes</p>
+                    <h3>Interpretation guidance</h3>
+                  </div>
+                </div>
+                <div class="summary-copy" id="pseudoNotes"></div>
+              </section>
+            </div>
+
+            <div class="results-column">
+              <section class="review-panel review-panel--results review-panel--status">
+                <div class="review-panel__header">
+                  <div>
+                    <p class="module-kicker">Generation</p>
+                    <h3>Output status</h3>
+                  </div>
+                </div>
+                <div id="generatorStatus"></div>
+              </section>
+
+              <section class="preview-panel preview-panel--code">
+                <div class="preview-panel__header">
+                  <div>
+                    <p class="section-kicker">Rendered Output</p>
+                    <h3>Generated source code</h3>
+                  </div>
+                  <span class="preview-panel__badge">Target bundle</span>
+                </div>
+
+                <label class="field">
+                  <span>Code workspace</span>
+                  <textarea
+                    id="generatedCodeOutput"
+                    rows="24"
+                    spellcheck="false"
+                    placeholder="Generated code will appear here."
+                  ></textarea>
+                </label>
+              </section>
+
+              <section class="control-section control-section--results">
+                <div class="control-section__header">
+                  <div>
+                    <p class="section-kicker">Rationale</p>
+                    <h3>Generation decisions</h3>
+                  </div>
+                </div>
+                <div class="summary-copy" id="generationRationale"></div>
+              </section>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

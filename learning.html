@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeGenesis Source Learning</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body data-page="learning">
+    <div class="enterprise-shell enterprise-shell--learning">
+      <header class="topbar topbar--learning">
+        <div class="brand-cluster">
+          <div class="brand-mark">CG</div>
+          <div class="brand-copy">
+            <p class="eyebrow">CodeGenesis</p>
+            <h1>Source Learning Workspace</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="page-link page-link--ghost" href="./intelligence.html" data-learning-back-link>Back to Intelligence</a>
+          <button type="button" class="page-link page-link--primary" data-action="open-results">
+            Continue to Results
+          </button>
+        </div>
+      </header>
+
+      <section class="workflow-strip workflow-strip--learning" aria-label="Workflow progress">
+        <a class="workflow-step workflow-step--completed" href="./index.html" data-step-key="configuration">
+          <span class="workflow-step__number" data-step-number>01</span>
+          <div class="workflow-step__body">
+            <strong>Configuration</strong>
+            <small>Completed platform foundation with environment and delivery context.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--completed" href="./intelligence.html" data-step-key="intelligence">
+          <span class="workflow-step__number" data-step-number>02</span>
+          <div class="workflow-step__body">
+            <strong>Intelligence Stack</strong>
+            <small>Completed reasoning setup with AI provider and vector retrieval profile.</small>
+          </div>
+          <span class="workflow-step__state">Done</span>
+        </a>
+        <a class="workflow-step workflow-step--current" href="./learning.html" data-step-key="learning" aria-current="step">
+          <span class="workflow-step__number" data-step-number>03</span>
+          <div class="workflow-step__body">
+            <strong>Source Learning</strong>
+            <small>Current step: teach the learner and prepare the output runtime.</small>
+          </div>
+          <span class="workflow-step__state">Current</span>
+        </a>
+        <a class="workflow-step workflow-step--next" href="./results.html" data-step-key="results">
+          <span class="workflow-step__number" data-step-number>04</span>
+          <div class="workflow-step__body">
+            <strong>Results Review</strong>
+            <small>Next: open the final review console for pseudo-code and generated output.</small>
+          </div>
+          <span class="workflow-step__state">Next</span>
+        </a>
+      </section>
+
+      <div class="shell-grid">
+        <aside class="workspace-rail">
+          <section class="rail-panel rail-panel--intro">
+            <p class="section-kicker">Source Learning</p>
+            <h2>Use this page to teach the platform from source code and prepare the target runtime after the intelligence stack has been confirmed.</h2>
+            <p>
+              Use this page to choose the source language profile, teach the
+              learner with real code, and set the target runtime before opening
+              the results review page.
+            </p>
+          </section>
+
+          <nav class="rail-nav" aria-label="Flow">
+            <a class="rail-nav__item rail-nav__item--completed" href="./index.html" data-step-key="configuration">
+              <span data-step-number>01</span>
+              <strong>Configuration</strong>
+              <small>Environment, IDE, blueprint, deployment</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--completed" href="./intelligence.html" data-step-key="intelligence">
+              <span data-step-number>02</span>
+              <strong>Intelligence Stack</strong>
+              <small>AI provider, models, vector retrieval</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--current" href="./learning.html" data-step-key="learning" aria-current="page">
+              <span data-step-number>03</span>
+              <strong>Source Learning</strong>
+              <small>Language intake, source code, target setup</small>
+            </a>
+            <a class="rail-nav__item rail-nav__item--next" href="./results.html" data-step-key="results">
+              <span data-step-number>04</span>
+              <strong>Results Review</strong>
+              <small>Pseudo-code, dependency analysis, generated output</small>
+            </a>
+          </nav>
+
+          <section class="rail-panel">
+            <p class="section-kicker">Learning Status</p>
+            <div class="inline-callout" id="learningPageStatus"></div>
+          </section>
+        </aside>
+
+        <main class="workspace-main">
+          <section class="command-deck command-deck--workspace command-deck--learning">
+            <div class="command-deck__copy">
+              <p class="eyebrow">Learning Stage</p>
+              <h2>Prepare source understanding and the target runtime here, then move to results for pseudo-code and generated output review.</h2>
+              <p>
+                This page is focused on code intake and target setup only. The
+                generated pseudo-code, dependency mapping, and rendered code stay
+                on the dedicated results screen.
+              </p>
+            </div>
+
+            <div class="command-deck__actions">
+              <button type="button" class="primary-button" data-action="open-results">
+                Next: Results Review
+              </button>
+              <a class="page-link page-link--ghost page-link--inline" href="./results.html">
+                Open Step 4
+              </a>
+            </div>
+          </section>
+
+          <section class="module-card module-card--learner" aria-labelledby="learner-title">
+            <div class="module-card__header">
+              <div>
+                <p class="module-kicker">Source Learning</p>
+                <h2 id="learner-title">Source Learning Workspace</h2>
+                <p class="module-description">
+                  Prepare the source-language profile and code sample here. The
+                  normalized pseudo-code and dependency analysis move to the
+                  separate results page.
+                </p>
+              </div>
+              <div class="module-badge">Semantic Intake</div>
+            </div>
+
+            <div class="module-card__body module-card__body--workspace-flow">
+              <section class="control-section control-section--learner">
+                <div class="control-section__header">
+                  <div>
+                    <p class="section-kicker">Source</p>
+                    <h3>Language profile selection</h3>
+                  </div>
+                  <p>
+                    Select the source syntax family, version, and training seed
+                    before preparing the pseudo-code interpretation.
+                  </p>
+                </div>
+
+                <div class="control-cluster">
+                  <div class="choice-grid choice-grid--catalog" id="sourceLanguageCards"></div>
+                </div>
+
+                <div class="inline-callout inline-callout--strong" id="sourceLanguageSummary"></div>
+                <div class="inline-callout inline-callout--intelligence" id="intelligenceAnalysisSummary"></div>
+
+                <div class="field-row">
+                  <label class="field field--panel">
+                    <span>Language version</span>
+                    <select id="sourceLanguageVersionSelect"></select>
+                    <small class="field-hint">Match the learner to the real syntax version in use.</small>
+                  </label>
+                  <label class="field field--panel">
+                    <span>Pattern seed</span>
+                    <select id="samplePatternSelect"></select>
+                    <small class="field-hint">Use a curated workflow sample or replace it with your own source.</small>
+                  </label>
+                </div>
+              </section>
+
+              <form id="learnerForm" class="action-surface action-surface--lab">
+                <div class="action-surface__header">
+                  <div>
+                    <p class="section-kicker">Training Input</p>
+                    <h3>Source code sample</h3>
+                  </div>
+                  <div class="action-row">
+                    <button type="button" class="secondary-button" id="loadSampleButton">
+                      Load sample pattern
+                    </button>
+                    <button type="submit" class="primary-button">
+                      Analyze input
+                    </button>
+                  </div>
+                </div>
+
+                <label class="field">
+                  <span>Editable source sample</span>
+                  <textarea
+                    id="sourceCodeInput"
+                    rows="18"
+                    spellcheck="false"
+                    placeholder="Paste or refine source code to teach the learner."
+                  ></textarea>
+                  <small class="field-hint">
+                    For multi-file learning, separate files with markers such as
+                    <code>=== file: src/main.js ===</code>
+                    and
+                    <code>=== file: src/services/inventory.js ===</code>.
+                  </small>
+                </label>
+
+                <div class="workspace-cta-panel">
+                  <div class="summary-copy">
+                    <p>
+                      The learning results are kept off this page on purpose.
+                      Run the pipeline and open the results page when you want to
+                      review pseudo-code, dependency mapping, and generated code logic.
+                    </p>
+                  </div>
+                  <button type="button" class="primary-button" data-action="open-results">
+                    Continue to Results
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section class="module-card module-card--generator" aria-labelledby="generator-title">
+            <div class="module-card__header">
+              <div>
+                <p class="module-kicker">Target Delivery</p>
+                <h2 id="generator-title">Target Delivery Setup</h2>
+                <p class="module-description">
+                  Choose the output runtime on this page, then review the final
+                  emitted code and rationale on the dedicated results screen.
+                </p>
+              </div>
+              <div class="module-badge">Release Targeting</div>
+            </div>
+
+            <div class="module-card__body module-card__body--workspace-flow">
+              <section class="action-surface action-surface--generator">
+                <div class="action-surface__header">
+                  <div>
+                    <p class="section-kicker">Target</p>
+                    <h3>Output language configuration</h3>
+                  </div>
+                </div>
+
+                <div class="control-cluster">
+                  <div class="choice-grid choice-grid--catalog" id="targetLanguageCards"></div>
+                </div>
+
+                <div class="inline-callout inline-callout--strong" id="targetLanguageSummary"></div>
+
+                <div class="field-row field-row--single-third">
+                  <label class="field field--panel">
+                    <span>Target version</span>
+                    <select id="targetLanguageVersionSelect"></select>
+                    <small class="field-hint">Pin the emitted code to a specific language version.</small>
+                  </label>
+                  <div class="field field--callout">
+                    <span>Preparation status</span>
+                    <div id="generatorStatus"></div>
+                  </div>
+                </div>
+
+                <div class="workspace-cta-panel workspace-cta-panel--generator">
+                  <div class="summary-copy">
+                    <p>
+                      When you open the results page, the platform rebuilds the
+                      latest pseudo-code interpretation and target-language output
+                      from the stored workspace selections.
+                    </p>
+                  </div>
+                  <button type="button" class="primary-button" data-action="open-results">
+                    Open Results Page
+                  </button>
+                </div>
+              </section>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
